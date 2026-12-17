@@ -8,7 +8,7 @@ This repository presents the project authored by [Pau](https://www.linkedin.com/
 
 During a basketball game, the outcome of a shot is affected by several factors, such as the distance to the rim, or the distance to the defender. Besides, players may not be affected by the same extent to these factors. For example, a corner specialist performs well on three-point shots, while the big center may dunk easily close to the rim despite being contested. This project aims to answer the question "What makes one shot better than another?" with this intuition in mind. 
 
-This repository contains a information on how to run the code, and a brief summary of the methods and results. More precise explanation can be found in its [YouTube video](https://www.youtube.com).
+This repository contains a information on how to run the code, and a brief summary of the methods and results. More precise explanation can be found in its [YouTube video](https://youtu.be/gsVrKHdDc10).
 
 ### Recommended Execution Pipeline
 
