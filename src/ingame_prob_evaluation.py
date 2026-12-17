@@ -199,7 +199,7 @@ shooter_name = game.roster.loc[game.roster["player_id"].astype(str) == str(shoot
 agg = pd.read_csv(results_path / "player_aggregates_clustered.csv")
 shooter_group = agg['cluster'][agg['player_id'].astype(str) == shooter_id]
 shooter_label = shooter_name[0] if len(shooter_name) > 0 else f"ID {shooter_id}"
-cluster_label = CLUSTER_NAMES.get(int(shooter_group), f"Profile {shooter_group}")
+cluster_label = CLUSTER_NAMES.get(int(shooter_group.iloc[0]), f"Profile {shooter_group}")
 shot_pts = 3 if is_three else 2
 xpps_val = prob_prof["median"] * shot_pts
 

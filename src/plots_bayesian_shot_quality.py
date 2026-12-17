@@ -203,7 +203,7 @@ def plot_pooling_impact(average, profile, FEATURES, group, X_matrix, labels, y):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 6), dpi=150)
     yy = np.arange(len(table))
     # Left: weights of the features (forest plot), average player and profile model
-    az.plot_forest([average, profile], model_names=["Average player", "Average model"], var_names=["betas"],
+    az.plot_forest([average], model_names=["Average player"], var_names=["betas"],
                    combined=True, hdi_prob=0.94, ax=ax1)
     fig.canvas.draw()
     ax1.set_yticklabels([t.get_text().split("[")[-1].rstrip("]") for t in ax1.get_yticklabels()], fontsize=8)

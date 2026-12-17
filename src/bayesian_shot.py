@@ -291,10 +291,10 @@ def fit(X, y, group=None, n_groups=0, group_names=None):
 
     # Run MCMC sampling (NUTS)
     trace =  pm.sample(1000, tune=1000, chains=4, target_accept=0.95,
-        quiet=True, progressbar=False, idata_kwargs={"log_likelihood": True},)
+        quiet=True, progressbar=False, idata_kwargs={"log_likelihood": True}, random_seed=42,)
 
     # Generate posterior predictive samples for model calibration and validation checks
-    pm.sample_posterior_predictive(trace, extend_inferencedata=True, progressbar=False)
+    pm.sample_posterior_predictive(trace, extend_inferencedata=True, progressbar=False, random_seed=42,)
 
     return trace
 

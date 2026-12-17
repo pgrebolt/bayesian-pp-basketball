@@ -20,7 +20,7 @@ git clone https://github.com/pgrebolt/bayesian-pp-basketball.git
 cd bayesian-pp-basketball
 ```
 
-#### 2. Create a virtual environment (Python 3.12)
+#### 2. Create a virtual environment (Python 3.11 or newer)
 ```bash
 python3 -m venv venv
 source venv/bin/activate
@@ -52,8 +52,8 @@ Additional flag `--shot` can be used to specify the plotted shot in the diagnost
 
 | Model | ROC-AUC  | Brier Score | Log Loss | Mean Predicted Prob. (Actual: `0.414`) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Average Player (Complete Pooling)** | 0.670 | 0.2180 | 0.6241 | 0.414 |
-| **Tactical Profile (Hierarchical Partial Pooling)** | **0.710** | **0.2080** | **0.6008** | **0.415** |
+| **Average Player (Complete Pooling)** | 0.668 | 0.2186 | 0.6253 | 0.414 |
+| **Tactical Profile (Partial Pooling)** | **0.709** | **0.2085** | **0.6019** | **0.414** |
 | **SkillCorner `shotQuality` (Commercial Benchmark)** | 0.719 | 0.2051 | 0.5939 | 0.430 |
 
 ### Methods
@@ -70,12 +70,11 @@ Grouping players by shooting profile relied on a K-means clustering algorithm, w
 
 The probability of scoring a shot is extracted from the logistic function applied to a weighted sum of the shot's features $$X_i$$, with $$\\beta_i$$ the weights and an intercept $$\\alpha$$: $$p_i = \\text{logistic}(\\alpha + \\boldsymbol{X}_i^\\text{T} \\times \\boldsymbol{\\beta})$$. The model infers the distribution of $$\\alpha$$ and $$\\beta_i$$ values that best reproduce the observed outcomes.
 
-Ignoring player profiles, the weights and intercept reproduced the likelihood of scoring by an average ACB player. Cluster-informed models are based on [partial pooling hierarchical bayesian model](https://www.codingpaths.com/bayesian/partial_pooling_demonstration/). This gives rise to a more accurate description of the shot outcome based on the shooters' preferences.
+Ignoring player profiles, the weights and intercept reproduced the likelihood of scoring by an average ACB player. Cluster-informed models are based on [partial pooling hierarchical Bayesian model](https://www.codingpaths.com/bayesian/partial_pooling_demonstration/). This gives rise to a more accurate description of the shot outcome based on the shooters' preferences.
 
 ![Bar plot showing the predicted shot outcome for each group, and the average player outcome, along with the true shooting efficiency. Only group shots are considered. When considering the player cluster, the predicted probability is closer to the true shooting efficiency](./results/bayesian_profile.png)
 
 Additional diagnostic plots are found in `results/`.
-(I WOULD INCLUDE THE BAR CHART AND THE WEIGHTS ONE, THE ONE WITH HORIZONTAL LINES)
 
 ### Conclusion and next steps
 

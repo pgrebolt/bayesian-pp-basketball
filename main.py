@@ -56,6 +56,9 @@ def main():
     env = dict(os.environ)
     if not args.show:
         env["MPLBACKEND"] = "Agg"  # figures are saved without opening windows
+    # Hide known, harmless library warnings
+    env.setdefault("PYTHONWARNINGS", "ignore:FigureCanvasAgg is non-interactive:UserWarning,"
+                   "ignore:hdi currently interprets:FutureWarning,ignore:X does not have valid feature names:UserWarning")
 
     if args.recluster or not CLUSTERS.exists():
         run("aggregates_analysis.py", [], env)

@@ -35,8 +35,6 @@ from typing import Dict, Optional, Tuple, Any
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import GroupKFold, cross_val_score
-import xgboost as xgb
-import shap
 
 # League prior sample size for Empirical Bayes shrinkage
 PRIOR_SAMPLE_SIZE = 5.0
@@ -281,6 +279,8 @@ def extract_player_features(shooter_id: int, shot_category: str, profiler: Optio
 
 def evaluate_player_metrics_impact(csv_path: str = "joan/shots_dataset.csv"):
     """Evaluate performance gains when adding player profiles & rhythm to graph features."""
+    import shap
+    import xgboost as xgb
     df = pd.read_csv(csv_path)
     profiler = PlayerProfiler(prior_m=5.0)
     profiler.fit(df)
