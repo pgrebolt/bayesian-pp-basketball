@@ -48,7 +48,7 @@ python main.py --rebuild-shots --refit
 
 Additional flag `--shot` can be used to specify the plotted shot in the diagnostic figures, representing the row of `models/all_shots_data.pkl` or a SkillCorner shot id (default: row 1200). The plots include the scoring probability of the shot (`results/ingame_<shot id>.png`) and a representation of the Voronoi tessellation applied to this shot (`results/voronoi_<shot id>.png`). Add `--show` to see each figure on screen as well as saving it.
 
-## Model Performance & Commercial Benchmark
+### Model Performance & Commercial Benchmark
 
 | Model | ROC-AUC  | Brier Score | Log Loss | Mean Predicted Prob. (Actual: `0.414`) |
 | :--- | :---: | :---: | :---: | :---: |
