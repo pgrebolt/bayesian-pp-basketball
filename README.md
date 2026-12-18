@@ -2,7 +2,7 @@
 
 ## Analytics Cup 2.0 - SkillCorner X Pysport
 
-This repository presents the project authored by [Pau](https://www.linkedin.com/in/pau-grebol-tomas/) and [Joan Grèbol Tomàs](https://github.com/jgrebol) for the SkillCorner and Pysport Analytics Cup 2.0, for the basketball dataset.
+This repository presents the project authored by [Pau Grèbol Tomàs](https://www.linkedin.com/in/pau-grebol-tomas/) and [Joan Grèbol Tomàs](https://github.com/jgrebol) for the SkillCorner and Pysport Analytics Cup 2.0, for the basketball dataset.
 
 ### Introduction
 
