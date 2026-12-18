@@ -78,7 +78,7 @@ Additional diagnostic plots are found in `results/`.
 
 ### Conclusion and next steps
 
-The current hierarchical bayesian model successfully reproduces the outcome trends of the different player shooting profiles with few input data. Additionally, it evaluates the importance of each feature shaping the shot's outcome, allowing coaches to design tactics to maximize the odds of a favorable shot. To increase both the precision and accuracy of the mode, the chosen features here might be updated with more informative metrics, or more shots data could also be used. Here, the available season 2025-26 aggregates were used to infer shooting groups, but other longer range aggregates might be used as well. Provided enough individual player data is available, extra partial pooling might be used to infer the personalized shot outcome.
+The current hierarchical bayesian model successfully reproduces the outcome trends of the different player shooting profiles with few input data. Additionally, it evaluates the importance of each feature shaping the shot's outcome, allowing coaches to design tactics to maximize the odds of a favorable shot. To increase both the precision and accuracy of the model, the chosen features here might be updated with more informative metrics, or more shots data could also be used. Here, the available season 2025-26 aggregates were used to infer shooting groups, but other longer range aggregates might be used as well. Provided enough individual player data is available, extra partial pooling might be used to infer the personalized shot outcome.
 
 If you use any of the codes or ideas presented here, please refer to it according to the open-source rules.
 
