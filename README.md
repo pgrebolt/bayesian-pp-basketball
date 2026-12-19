@@ -74,7 +74,7 @@ Ignoring player profiles, the weights and intercept reproduced the likelihood of
 
 ![Bar plot showing the predicted shot outcome for each group, and the average player outcome, along with the true shooting efficiency. Only group shots are considered. When considering the player cluster, the predicted probability is closer to the true shooting efficiency](./results/bayesian_profile.png)
 
-Additional diagnostic plots are found in `results/`.
+Additional diagnostic plots are found in `results/`. *Data loading script based on [this repo](https://github.com/chenyanai/basketball-actions-detection-benchmark)*.
 
 ### Conclusion and next steps
 
